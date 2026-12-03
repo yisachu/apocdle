@@ -1,0 +1,15 @@
+/* ApocDle fonts. Drop your font files into the /fonts folder using the names below (any of .woff2 / .woff / .ttf / .otf).
+   Nothing to edit here: a missing file just falls back to the Google "Barlow" fonts, so the site never breaks.
+   See fonts/README.txt for what each name is used for. */
+@font-face{font-family:"ApocMain";font-weight:400 500;font-style:normal;font-display:swap;src:url("../fonts/main-regular.woff2") format("woff2"), url("../fonts/main-regular.woff") format("woff"), url("../fonts/main-regular.ttf") format("truetype"), url("../fonts/main-regular.otf") format("opentype")}
+@font-face{font-family:"ApocMain";font-weight:600;font-style:normal;font-display:swap;src:url("../fonts/main-semibold.woff2") format("woff2"), url("../fonts/main-semibold.woff") format("woff"), url("../fonts/main-semibold.ttf") format("truetype"), url("../fonts/main-semibold.otf") format("opentype")}
+@font-face{font-family:"ApocMain";font-weight:700;font-style:normal;font-display:swap;src:url("../fonts/main-bold.woff2") format("woff2"), url("../fonts/main-bold.woff") format("woff"), url("../fonts/main-bold.ttf") format("truetype"), url("../fonts/main-bold.otf") format("opentype")}
+@font-face{font-family:"ApocMain";font-weight:800 900;font-style:normal;font-display:swap;src:url("../fonts/main-heavy.woff2") format("woff2"), url("../fonts/main-heavy.woff") format("woff"), url("../fonts/main-heavy.ttf") format("truetype"), url("../fonts/main-heavy.otf") format("opentype")}
+@font-face{font-family:"ApocMain";font-weight:400 900;font-style:italic;font-display:swap;src:url("../fonts/main-italic.woff2") format("woff2"), url("../fonts/main-italic.woff") format("woff"), url("../fonts/main-italic.ttf") format("truetype"), url("../fonts/main-italic.otf") format("opentype")}
+@font-face{font-family:"ApocLogo";font-weight:400 900;font-style:italic;font-display:swap;src:url("../fonts/logo.woff2") format("woff2"), url("../fonts/logo.woff") format("woff"), url("../fonts/logo.ttf") format("truetype"), url("../fonts/logo.otf") format("opentype")}
+
+/* the two font stacks used by the whole site (your file first, then the built-in fallback) */
+:root{
+  --head:"ApocMain","Barlow Semi Condensed","Barlow Condensed","Arial Narrow",Arial,sans-serif;       /* all text */
+  --logo-font:"ApocLogo","Barlow Condensed","Arial Narrow",Arial,sans-serif;                          /* APOCDLE text logo (only shown when assets/logo.png is missing) */
+}

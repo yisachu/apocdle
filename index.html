@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApocDle</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;1,800&family=Barlow+Semi+Condensed:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/inventory.css">
+</head>
+<body>
+<!-- The page is built from js/theme.js. To change how it looks, use editor.html and replace js/theme.js with its output.
+     Logo: assets/logo.png. Backgrounds: assets/backgrounds/. Menu button pictures: assets/menu/. -->
+<div class="site" id="site"></div>
+
+<script src="js/theme-engine.js"></script>
+<script src="js/theme.js"></script>
+<script>
+  const site = document.getElementById("site");
+  buildHome(site);
+  applyTheme(site, mergeTheme(DEFAULT_THEME, typeof THEME !== "undefined" ? THEME : {}));
+</script>
+<script src="js/favicon.js"></script>
+</body>
+</html>

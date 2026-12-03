@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApocDle - Silhouette</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;1,800&family=Barlow+Semi+Condensed:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/inventory.css">
+<link rel="stylesheet" href="css/modes.css">
+</head>
+<body>
+<!-- Panel, background, stripes and crosses come from js/theme.js (same as the home page and Classic). -->
+<div class="site silhouette" id="site">
+  <div class="bg"></div><div class="bg-dim"></div>
+  <main class="inv narrow">
+
+    <div class="topnav">
+      <a class="navlink" href="index.html">&larr; Menu</a>
+      <button class="gbox gu" id="giveup" type="button" aria-label="Give up" title="Give up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18" stroke="currentColor" stroke-width="2" fill="none"/><path d="M7 4h12l-3 4.5 3 4.5H7z" fill="currentColor"/></svg></button>
+    </div>
+
+    <header class="chead">
+      <div class="home-link">
+        <img src="assets/logo.png" alt="ApocDle" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+        <span class="logo" hidden><span class="a">APOC</span><span class="d">DLE</span></span>
+      </div>
+    </header>
+
+    <section class="intro"><h1>SILHOUETTE</h1></section>
+
+    <div id="play">
+      <div class="pips row" id="pips"></div>
+      <div class="cat" id="roundTag"></div>
+
+      <div class="sil-stage" id="silStage">
+        <img class="sil-img" id="silImg" alt="Weapon silhouette" draggable="false" hidden>
+        <div class="err" id="silErr" hidden></div>
+      </div>
+
+      <div class="ac">
+        <svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+        <input id="guess" type="text" placeholder="Who's that weapon?" autocomplete="off" spellcheck="false">
+        <div class="list" id="list"></div>
+      </div>
+      <div class="msg" id="msg"></div>
+
+      <div class="wrong" id="wrong"></div>
+      <section class="result" id="reveal" hidden></section>
+      <div class="next-row"><button class="rbtn" id="next" type="button" hidden>Next Round</button></div>
+    </div>
+
+    <section class="result" id="results" hidden></section>
+  </main>
+</div>
+
+<script src="js/theme-engine.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/data.js"></script>
+<script src="js/parser.js"></script>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script>
+  const THEME_FULL = mergeTheme(DEFAULT_THEME, typeof THEME !== "undefined" ? THEME : {});
+  applyThemeVars($("site"), THEME_FULL);
+</script>
+<script src="js/modes.js"></script>
+<script src="js/silhouette.js"></script>
+<script src="js/favicon.js"></script>
+</body>
+</html>

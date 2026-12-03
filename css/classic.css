@@ -1,0 +1,7 @@
+/* ApocDle - Classic mode: the guess table. Everything shared with Silhouette is in css/modes.css. */
+/* ---- table ---- */
+.scroll{overflow-x:auto;overflow-y:visible;padding:0 4px 6px 0}
+.gtable{min-width:1090px}
+.row{display:grid;grid-template-columns:240px repeat(8,minmax(100px,1fr));gap:6px;margin-bottom:6px}
+.row.head{margin-bottom:8px}
+
