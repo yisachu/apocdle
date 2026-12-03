@@ -1,0 +1,58 @@
+/* Styles for editor.html only (not part of the game) */
+body.ed{height:100vh;display:flex;flex-direction:column;background:#131517;color:#d9dee2;font:14px/1.35 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow:hidden}
+.ed button,.ed select,.ed input,.ed textarea{font:inherit;color:inherit}
+.ed-top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#1b1e21;border-bottom:1px solid #2c3136;flex-wrap:wrap}
+.ed-title{font-size:16px;letter-spacing:.04em}
+.grow{flex:1}
+.ed-top label{display:flex;align-items:center;gap:6px;color:#aab2b9}
+.ed button{padding:6px 12px;background:#262a2e;border:1px solid #3a4046;border-radius:4px;cursor:pointer}
+.ed button:hover{background:#30353a}
+.ed button.primary{background:#2f81c7;border-color:#3b92dc;color:#fff}
+.ed button.primary:hover{background:#3b92dc}
+.ed select{background:#262a2e;border:1px solid #3a4046;border-radius:4px;padding:5px}
+
+.ed-main{flex:1;min-height:0;display:flex}
+.ed-preview{flex:1;min-width:0;display:flex;flex-direction:column;background:#0d0f10}
+.frame{flex:1;min-height:0;width:100%;margin:0 auto;overflow:auto;background:#000;transition:width .2s}
+.ed .site{min-height:100%}
+.hint{padding:6px 12px;font-size:12px;color:#8b949c;background:#1b1e21;border-top:1px solid #2c3136}
+
+.ed-panel{width:380px;flex:none;display:flex;flex-direction:column;background:#1b1e21;border-left:1px solid #2c3136;min-height:0}
+.muted{color:#8b949c;font-weight:400;font-size:12px}
+.sel-box{padding:10px 12px;border-bottom:1px solid #2c3136}
+.sel-box h3,.out-head b{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#4cc2ff}
+.sel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.sel-grid label{display:flex;flex-direction:column;gap:2px;font-size:11px;color:#8b949c;text-transform:uppercase}
+.sel-grid input,.sel-box select,.sel-box .lbl{background:#101214;border:1px solid #333a40;border-radius:3px;padding:4px 6px;width:100%}
+.sel-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.sel-row button{padding:4px 9px}
+.sel-row .lbl{flex:1;min-width:100px}
+
+.controls{flex:1;min-height:0;overflow:auto}
+.controls details{border-bottom:1px solid #2c3136}
+.controls summary{padding:9px 12px;cursor:pointer;font-weight:600;letter-spacing:.03em;user-select:none;background:#202428}
+.controls summary:hover{background:#262b30}
+.rows{padding:6px 12px 10px}
+.row{display:grid;grid-template-columns:118px 1fr 58px;gap:8px;align-items:center;margin:5px 0}
+.row.text,.row.check,.row.color,.row.select{grid-template-columns:118px 1fr}
+.row.list{grid-template-columns:1fr}
+.row.list textarea{width:100%;background:#101214;border:1px solid #333a40;border-radius:3px;padding:4px 6px;font:12px/1.35 ui-monospace,Consolas,monospace;resize:vertical;white-space:pre}
+.row.select select{width:100%}
+.row > label{color:#b4bcc3;font-size:13px}
+.row input[type=range]{width:100%;accent-color:#4cc2ff}
+.row input[type=number],.row input[type=text]{width:100%;background:#101214;border:1px solid #333a40;border-radius:3px;padding:3px 5px}
+.row input[type=color]{width:46px;height:26px;padding:0;border:1px solid #333a40;background:none;cursor:pointer}
+.row input[type=checkbox]{width:18px;height:18px;accent-color:#4cc2ff}
+
+.out-box{padding:8px 12px 12px;border-top:1px solid #2c3136;background:#16191b}
+.out-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:8px}
+#out,#importText{width:100%;height:140px;resize:vertical;background:#0e1012;border:1px solid #2f353a;border-radius:3px;padding:6px;font:12px/1.35 ui-monospace,Consolas,monospace;white-space:pre;color:#bfe3ff}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;z-index:50}
+.modal[hidden]{display:none}
+.modal-card{width:min(640px,92vw);background:#1b1e21;border:1px solid #3a4046;border-radius:6px;padding:16px}
+.modal-card #importText{height:300px;margin:8px 0}
+.modal-actions{display:flex;justify-content:flex-end;gap:8px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#2f81c7;color:#fff;padding:8px 16px;border-radius:4px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.toast.show{opacity:1}
+@media(max-width:900px){.ed-main{flex-direction:column}.ed-panel{width:auto;height:50%}}
