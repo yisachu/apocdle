@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApocDle - Asset Checker (temporary)</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div class="bg"></div>
+<div class="bg-dim"></div>
+
+<main class="wrap chk">
+  <section class="panel game">
+    <h1>Asset Checker</h1>
+    <div class="sub">Temporary page. Lists every weapon with its icon, silhouette, sounds and details so you can spot missing files. Delete <code>checker.html</code> and <code>js/checker.js</code> when you're done. <a href="index.html" style="color:var(--salmon)">&larr; Home</a></div>
+
+    <div class="sumgrid" id="summary"></div>
+
+    <div class="chk-tools">
+      <input type="text" id="q" placeholder="Filter by name, class, type..." autocomplete="off">
+      <label><input type="checkbox" id="onlyMissing"> Only show weapons with missing files</label>
+      <button class="btn" id="copyMissing" disabled>Copy missing list</button>
+      <span id="status" class="sub" style="margin:0">Checking files...</span>
+    </div>
+
+    <div class="chk-wrap">
+      <table class="chk-table">
+        <thead>
+          <tr><th>Icon</th><th>Weapon &amp; details</th><th>Silhouette (file / black)</th><th>Sound (unsuppressed)</th><th>Sound (suppressed)</th></tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/parser.js"></script>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/checker.js"></script>
+<script src="js/favicon.js"></script>
+</body>
+</html>
