@@ -21,6 +21,8 @@ const CFG = {
     sounds: {},
     soundsSup: {}
   },
+  siteUrl: "",   // the link put at the end of shared results, e.g. "https://apocdle.com" (blank = the address the page is on)
+  dailyTimezone: "America/New_York",   // the Daily changes at 12:00 am in this time zone (Eastern; follows EST/EDT automatically)
   dailyStart: "2026-12-03",   // Daily #1 is this date (YYYY-MM-DD); each day after counts up by one
   soundRounds: 6,         // Sound mode: rounds per game (odd rounds unsuppressed, even rounds suppressed)
   soundMaxGuesses: 4,     // Sound mode: guesses per round (Classic has no limit)

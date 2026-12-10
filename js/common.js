@@ -13,9 +13,11 @@ function hash(str){
   for(let i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
   return h >>> 0;
 }
+/* Today's date as YYYY-MM-DD in the daily reset time zone (CFG.dailyTimezone, New York), so the Daily changes
+   at 12:00 am Eastern for everybody, wherever they are. */
 function todayKey(){
-  const d = new Date();
-  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  try{ return new Intl.DateTimeFormat("en-CA", { timeZone: CFG.dailyTimezone, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
+  catch(e){ const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
 }
 function mulberry32(a){
   return function(){
@@ -71,10 +73,12 @@ const soundUrls    = n => soundFileUrls(n, CFG.sounds.suffix,    CFG.overrides.s
 const soundSupUrls = n => soundFileUrls(n, CFG.sounds.supSuffix, CFG.overrides.soundsSup[n]);
 
 /* Which sound files a weapon is expected to have */
-const hasUnsupSound = n => !CFG.soundSuppressedOnly.includes(n);
+const _nk = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");          // "AS VAL", "as-val" and "AS Val" all match
+const nameIn = (list, n) => list.some(x => _nk(x) === _nk(n));
+const hasUnsupSound = n => !nameIn(CFG.soundSuppressedOnly, n);
 const hasSupSound = n => soundAnswers(n).some(x => {
-  if(CFG.soundNoSuppressed.includes(x)) return false;
-  if(CFG.soundSuppressedOnly.includes(x)) return true;
+  if(nameIn(CFG.soundNoSuppressed, x)) return false;
+  if(nameIn(CFG.soundSuppressedOnly, x)) return true;
   const w = DB.find(d => d.name === x);
   return !!w && w.att.includes("Suppressor");
 });

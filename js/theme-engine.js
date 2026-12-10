@@ -175,10 +175,10 @@ function buildHome(site, opts = {}){
       <section class="block">
         <div class="bar"><span class="t-bottom"></span><button class="min" type="button" aria-label="Collapse" aria-expanded="true">&ndash;</button></div>
         <nav class="grid g-bottom" aria-label="Game modes">
-          <a class="item" data-key="daily" href="classic.html?daily"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
-          <a class="item" data-key="classic" href="classic.html"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
-          <a class="item" data-key="silhouette" href="silhouette.html"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
-          <a class="item" data-key="sound" href="sound.html"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
+          <a class="item" data-key="daily" href="daily/"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
+          <a class="item" data-key="classic" href="classic/"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
+          <a class="item" data-key="silhouette" href="silhouette/"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
+          <a class="item" data-key="sound" href="sound/"><img class="btn-img" alt="" hidden><span class="tag"></span>${handle}</a>
         </nav>
       </section>
       <div class="easter"><img alt="" hidden></div>

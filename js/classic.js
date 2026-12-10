@@ -26,8 +26,8 @@ let target, guesses, over, isDaily;
 
 /* Daily #1 is CFG.dailyStart; the number goes up by one each calendar day (local time) */
 function dailyNumber(){
-  const [y, m, d] = CFG.dailyStart.split("-").map(Number), n = new Date();
-  return Math.max(1, Math.round((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.UTC(y, m - 1, d)) / 864e5) + 1);
+  const ymd = s => Date.UTC(...s.split("-").map((v, i) => i === 1 ? v - 1 : +v));
+  return Math.max(1, Math.round((ymd(todayKey()) - ymd(CFG.dailyStart)) / 864e5) + 1);
 }
 /* Wordle-style text: one row of squares per guess (the 8 categories), green = correct, yellow = partial, red = wrong */
 function shareText(){
@@ -35,7 +35,7 @@ function shareText(){
   const won = guesses[guesses.length - 1] === target.name;
   const rows = guesses.map(n => compare(DB.find(w => w.name === n), target).map(c => sq[c.st]).join(""));
   const head = `ApocDle Daily #${dailyNumber()} - ${won ? guesses.length + (guesses.length === 1 ? " guess" : " guesses") : "gave up after " + guesses.length}`;
-  return [head, "", ...rows, "", new URL("index.html", location.href).href].join("\n");
+  return [head, "", ...rows, "", (CFG.siteUrl || new URL("./", document.baseURI).href)].join("\n");
 }
 async function copyText(text){
   try{ await navigator.clipboard.writeText(text); return true; }
@@ -47,7 +47,7 @@ async function copyText(text){
   }
 }
 
-/* classic.html?daily = the daily weapon (the only daily mode); classic.html = infinite random weapons */
+/* /daily = the daily weapon (the only daily mode); /classic = infinite random weapons */
 function loadGame(daily, fresh){
   isDaily = daily;
   if(daily){
@@ -154,4 +154,4 @@ setupGuessBox({
 $("giveup").addEventListener("click", giveUp);
 
 $("headRow").innerHTML = ["Name", ...COLUMNS].map(c => `<div class="cat">${c}</div>`).join("");
-loadGame(new URLSearchParams(location.search).has("daily"));
+loadGame(!!window.FORCE_DAILY || new URLSearchParams(location.search).has("daily"));
