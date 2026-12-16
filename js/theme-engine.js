@@ -182,7 +182,7 @@ function buildHome(site, opts = {}){
         </nav>
       </section>
       <div class="easter"><img alt="" hidden></div>
-      <footer class="credits"><h2></h2><div class="lines"></div></footer>
+      <div class="credits" data-nosnippet><h2></h2><div class="lines"></div></div>
     </main>`;
   /* the minus sign on each title bar folds its inventory grid away (and the plus sign opens it again) */
   if(!opts.edit) site.querySelectorAll(".block").forEach(block => {

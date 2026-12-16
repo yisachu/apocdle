@@ -173,8 +173,8 @@ function logoHTML(){
 function renderHeader(current){
   const tabs = [["classic","Classic"],["silhouette","Silhouette"],["sound","Sound"]];
   $("siteHeader").innerHTML =
-    `<header class="top small"><a href="index.html" class="home-link" title="Home">${logoHTML()}</a></header>` +
-    `<nav class="modes"><a href="index.html">Home</a>` +
+    `<header class="top small"><a href="./" class="home-link" title="Home">${logoHTML()}</a></header>` +
+    `<nav class="modes"><a href="./">Home</a>` +
     tabs.map(([k,l]) => `<a href="${k}.html"${k === current ? ' class="on"' : ""}>${l}</a>`).join("") + `</nav>`;
 }
 
