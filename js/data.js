@@ -82,7 +82,7 @@ SOCOM MK23;Secondary;Pistol;SPECIAL;.45 ACP;12, 17;Semi;N/A;2x3
 M93R;Secondary;Machine Pistol;SPECIAL FORCES;9mm Parabellum;20, 30;Burst, Semi;Suppressor, Sight;2x3
 MAC-10;Secondary;Machine Pistol;CIVILIAN;.45 ACP;30;Auto, Semi;Suppressor;2x3
 Skorpion vz.65;Secondary;Machine Pistol;SOVIET;9mm Soviet;20, 30;Auto, Semi;Sight, Suppressor, Grip;2x3
-TEC-9;Secondary;Machine Pistol;CIVILIAN;9mm Parabellum;20, 30;Auto, Semi;Suppressor;2x3
+TEC-9;Secondary;Machine Pistol;CIVILIAN;9mm Parabellum;20, 32;Auto, Semi;Suppressor;2x3
 M1911 F/A;Secondary;Machine Pistol;SPECIAL;.45 ACP;7, 12;Auto;Suppressor, Laser;2x3
 Snake's MAC-10;Secondary;Machine Pistol;SPECIAL;.45 ACP;30;Auto, Semi;Sight, Grip;2x4
 Sweeper Desert Eagle;Secondary;Machine Pistol;SPECIAL;.44 Magnum;8, 12;Auto;Suppressor, Sight;2x3
