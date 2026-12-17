@@ -2,7 +2,7 @@
    Name;Slot;Type;Class;Ammo;Capacity;Fire Modes;Attachments;Size
    Blank lines are ignored. Edit this file to add or change weapons. */
 const RAW = `M1903 Springfield;Primary;Marksman Rifle;CIVILIAN, SURPLUS;.30-06 Springfield;5;Semi;Suppressor, Sight, Grip;2x7
-M21;Primary;Marksman Rifle;MILITARY, POLICE;7.62mm NATO;20;Semi;Suppressor, Sight, Grip;2x7
+M21;Primary;Marksman Rifle;MILITARY, POLICE;7.62mm NATO;20, 30;Semi;Suppressor, Sight, Grip;2x7
 Model 788;Primary;Marksman Rifle;CIVILIAN;.44 Magnum;3;Semi;Suppressor, Grip;2x7
 Model 788 Carbine;Primary;Marksman Rifle;CIVILIAN, POLICE;7.62mm NATO;3;Semi;Suppressor, Grip;2x6
 Mosin-Nagant PU;Primary;Marksman Rifle;SOVIET;7.62mm Rimmed;5;Semi;Suppressor, Sight;2x7
@@ -54,7 +54,7 @@ AS Val;Primary;Assault Rifle;SOVIET;9mm Subsonic;10, 20, 30;Auto, Semi;Sight, Gr
 FAL;Primary;Battle Rifle;SPECIAL FORCES;7.62mm NATO;20, 30;Auto, Semi;Suppressor, Sight, Grip;2x7
 G3;Primary;Battle Rifle;SPECIAL FORCES;7.62mm NATO;10, 20, 30;Auto, Semi;Suppressor, Sight, Grip;2x7
 M1 Garand;Primary;Battle Rifle;CIVILIAN, SURPLUS;.30-06 Springfield;8;Semi;Suppressor, Sight, Grip;2x7
-M14;Primary;Battle Rifle;SURPLUS;7.62mm NATO;20;Auto, Semi;Suppressor, Sight, Grip;2x7
+M14;Primary;Battle Rifle;SURPLUS;7.62mm NATO;20, 30;Auto, Semi;Suppressor, Sight, Grip;2x7
 SVT-40;Primary;Battle Rifle;SOVIET;7.62mm Rimmed;10;Semi;Suppressor, Sight, Grip;2x7
 M1918A2 BAR;Primary;Light Machine Gun;SURPLUS;.30-06 Springfield;20, 30;Auto, Semi;Suppressor, Sight, Grip;2x7
 M1919A6;Primary;Light Machine Gun;SURPLUS;.30-06 Springfield;100;Auto;Sight;2x7
