@@ -9,7 +9,7 @@ Mosin-Nagant PU;Primary;Marksman Rifle;SOVIET;7.62mm Rimmed;5;Semi;Suppressor, S
 MSG-90;Primary;Marksman Rifle;SPECIAL FORCES;7.62mm NATO;10, 20, 30;Semi;Suppressor, Sight, Grip;2x7
 PSG-1;Primary;Marksman Rifle;SPECIAL FORCES;7.62mm NATO;10, 20, 30;Semi;Suppressor, Grip;2x7
 Dragunov;Primary;Marksman Rifle;SOVIET;7.62mm Rimmed;10;Semi;Suppressor, Sight, Grip;2x7
-VSS Vintorez;Primary;Marksman Rifle;SOVIET;9mm Subsonic;10, 20, 30;Semi;Suppressor, Sight, Grip;2x5
+VSS Vintorez;Primary;Marksman Rifle;SOVIET;9mm Subsonic;10, 20, 30;Semi;Sight, Grip;2x5
 Mini-14;Primary;Rifle;CIVILIAN;5.56mm NATO;20, 30;Semi;Suppressor, Sight, Grip;2x6
 Model 94;Primary;Rifle;CIVILIAN;.44 Magnum;11;Semi;Suppressor, Sight, Grip;2x6
 Model 94 Ranger;Primary;Rifle;CIVILIAN;.357 Magnum;9;Semi;Suppressor, Sight, Grip;2x5
@@ -71,7 +71,7 @@ Snubnose;Secondary;Revolver;CIVILIAN;.45 ACP;6;Semi;N/A;2x2
 XMDS-1A;Secondary;Revolver;SPECIAL;Medical Darts;6;Semi;Sight;2x3
 Desert Eagle;Secondary;Pistol;CIVILIAN;.44 Magnum;8;Semi;Suppressor, Sight, Laser;2x3
 G17;Secondary;Pistol;POLICE;9mm Parabellum;17;Semi;Suppressor, Laser;2x3
-Hi-Power;Secondary;Pistol;MILITARY, POLICE;9mm Parabellum;15;Semi;Suppressor, Laser;2x3
+Hi-Power;Secondary;Pistol;MILITARY, POLICE;9mm Parabellum;13;Semi;Suppressor, Laser;2x3
 M9;Secondary;Pistol;MILITARY, POLICE;9mm Parabellum;15, 30;Semi;Suppressor, Laser;2x3
 M1911;Secondary;Pistol;CIVILIAN;.45 ACP;7, 12;Semi;Suppressor, Laser;2x3
 Makarov;Secondary;Pistol;SOVIET;9mm Soviet;8, 84;Semi;Suppressor;2x3
@@ -82,7 +82,7 @@ SOCOM MK23;Secondary;Pistol;SPECIAL;.45 ACP;12, 17;Semi;N/A;2x3
 M93R;Secondary;Machine Pistol;SPECIAL FORCES;9mm Parabellum;20, 30;Burst, Semi;Suppressor, Sight;2x3
 MAC-10;Secondary;Machine Pistol;CIVILIAN;.45 ACP;30;Auto, Semi;Suppressor;2x3
 Skorpion vz.65;Secondary;Machine Pistol;SOVIET;9mm Soviet;20, 30;Auto, Semi;Sight, Suppressor, Grip;2x3
-TEC-9;Secondary;Machine Pistol;CIVILIAN;9mm Parabellum;20;Auto, Semi;Suppressor;2x3
+TEC-9;Secondary;Machine Pistol;CIVILIAN;9mm Parabellum;20, 30;Auto, Semi;Suppressor;2x3
 M1911 F/A;Secondary;Machine Pistol;SPECIAL;.45 ACP;7, 12;Auto;Suppressor, Laser;2x3
 Snake's MAC-10;Secondary;Machine Pistol;SPECIAL;.45 ACP;30;Auto, Semi;Sight, Grip;2x4
 Sweeper Desert Eagle;Secondary;Machine Pistol;SPECIAL;.44 Magnum;8, 12;Auto;Suppressor, Sight;2x3
